@@ -1,2 +1,15 @@
-loader binary (for note) is running at nc 0 10040
+# note
+
+Check out my SECURITY PATCH for mmap(). despite no-ASLR setting, it will randomize memory layout. so it will contribute for exploit mitigation. wanna try sample application?
+
+## Remote
+
+Direct connection: `nc pwnable.kr 10040`
+
 pwn it and get flag.
+
+## Local run
+
+Run `./run.sh`, then connect with `nc 127.0.0.1 10040`.
+
+Host environment: Ubuntu 22.04, Linux 5.15.0-131-generic.
