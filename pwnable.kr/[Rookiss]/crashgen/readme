@@ -1,0 +1,11 @@
+# crashgen
+
+let me know if you have any memory crashes so I can fix them.
+
+## Remote
+
+Direct connection: `nc pwnable.kr 10032`
+
+## Local run
+
+Run `./run.sh`, then connect with `nc 127.0.0.1 10032`.

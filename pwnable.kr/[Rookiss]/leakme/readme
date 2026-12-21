@@ -1,0 +1,19 @@
+# leakme
+
+Please pwn me without seeing me
+
+## Remote
+
+Direct connection: `nc pwnable.kr 10033`
+
+Environment: Ubuntu 16.04 (glibc 2.23)
+
+If you want to run leakme binary locally: 
+LD_PRELOAD=./libc-2.23.so ./ld-2.23.so --library-path . ./leakme
+
+If you want to analyze with gdb:
+gdb -ex "set exec-wrapper env LD_PRELOAD=./libc-2.23.so ./ld-2.23.so --library-path ." ./leakme
+
+## Local run
+
+Run `./run.sh`, then connect with `nc 127.0.0.1 10033`.

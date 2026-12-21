@@ -1,0 +1,11 @@
+# chatbot
+
+Please find vulns and exploit this chat application.
+
+## Remote
+
+Direct connection: `nc pwnable.kr 10031`
+
+## Local run
+
+Run `./run.sh`, then connect with `nc 127.0.0.1 10031`.

@@ -1,0 +1,12 @@
+>>> io = process("hunter")
+[x] Starting local process './hunter'
+[+] Starting local process './hunter': pid 10686
+>>> io.sendline("noamnoamnoamnoam")
+>>> io.sendline("3")
+>>> io.sendline("noamnoam")
+>>> io.sendline(b"1337")
+>>> io.send(b"black sheep wall")
+>>> io.recv(10000)
+
+
+b'what is your name?:hello noamnoa!\n1. spawn a monster\n2. hunt the monster\n3. change player\n4. buy item\nwrong number\n1. spawn a monster\n2. hunt the monster\n3. change player\n4. buy item\nwhat is your name?:1. spawn a monster\n2. hunt the monster\n3. change player\n4. buy item\nwrong number\n1. spawn a monster\n2. hunt the monster\n3. change player\n4. buy item\nyour command? :you shall have visual noamnoam\xb3\xd2\xe5\t!!\n1. spawn a monster\n2. hunt the monster\n3. change player\n4. buy item\n'
