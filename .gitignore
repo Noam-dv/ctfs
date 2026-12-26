@@ -19,3 +19,5 @@ pwnable.kr/**/xpl.py
 pwnable.kr/**/exploit.py
 pwnable.co.il/**/exploit.py
 pwnable.co.il/**/xpl.py
+**/softmmu
+**/calc

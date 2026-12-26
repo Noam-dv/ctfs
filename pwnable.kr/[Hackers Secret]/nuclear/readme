@@ -1,0 +1,16 @@
+# nuclear
+
+Do you like starcraft?
+
+## Remote
+
+Direct connection: `nc pwnable.kr 10053`
+
+once you connect to port 10053, the "run.sh" will be executed under nuclear_pwn privilege.
+make connection to challenge (nc pwnable.kr 10053) then get the flag.
+
+gdb --args ./ld-linux-x86-64.so.1 --library-path . ./nuclear
+
+## Local run
+
+Run `./run.sh`, then connect with `nc 127.0.0.1 10053`.
